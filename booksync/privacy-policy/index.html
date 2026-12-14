@@ -1,0 +1,236 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>利用規約・プライバシーポリシー | BookSync</title>
+  <style>
+    :root {
+      --primary: #00796B;
+      --primary-light: #E0F2F1;
+      --text: #1E293B;
+      --subtext: #475569;
+      --bg: #F8FAFC;
+      --card: #FFFFFF;
+      --border: #E2E8F0;
+      --danger-bg: #FEF2F2;
+      --danger-border: #FECACA;
+      --danger-text: #B91C1C;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      font-family: -apple-system, BlinkMacSystemFont, "Hiragino Kaku Gothic ProN", "Hiragino Sans", Meiryo, sans-serif;
+      background-color: var(--bg);
+      color: var(--text);
+      line-height: 1.75;
+      font-size: 15px;
+    }
+    header {
+      background-color: var(--primary);
+      color: #FFFFFF;
+      padding: 28px 20px;
+      text-align: center;
+    }
+    header h1 {
+      margin: 0;
+      font-size: 20px;
+      font-weight: 700;
+    }
+    header p {
+      margin: 6px 0 0;
+      font-size: 13px;
+      opacity: 0.9;
+    }
+    main {
+      max-width: 800px;
+      margin: 24px auto 60px;
+      padding: 0 16px;
+    }
+    .nav-links {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+      margin-bottom: 24px;
+    }
+    .nav-links a {
+      background: var(--card);
+      border: 1px solid var(--border);
+      color: var(--primary);
+      text-decoration: none;
+      padding: 6px 12px;
+      border-radius: 20px;
+      font-size: 13px;
+      font-weight: 600;
+    }
+    section {
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 12px;
+      padding: 24px 20px;
+      margin-bottom: 24px;
+    }
+    h2 {
+      margin-top: 0;
+      font-size: 18px;
+      color: var(--primary);
+      border-bottom: 2px solid var(--primary-light);
+      padding-bottom: 8px;
+    }
+    h3 {
+      font-size: 15px;
+      margin: 20px 0 8px;
+      color: var(--text);
+    }
+    p, ul, ol {
+      margin: 8px 0;
+      color: var(--subtext);
+    }
+    ul, ol {
+      padding-left: 22px;
+    }
+    li {
+      margin-bottom: 6px;
+    }
+    a {
+      color: var(--primary);
+      word-break: break-all;
+    }
+    .delete-box {
+      background: var(--danger-bg);
+      border: 1px solid var(--danger-border);
+      border-radius: 8px;
+      padding: 16px;
+      margin: 12px 0;
+    }
+    .delete-box strong {
+      color: var(--danger-text);
+    }
+    footer {
+      text-align: center;
+      color: var(--subtext);
+      font-size: 13px;
+      padding-bottom: 40px;
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <h1>BookSync 利用規約・プライバシーポリシー</h1>
+  <p>蔵書・買い物メモ管理アプリ「BookSync」</p>
+</header>
+
+<main>
+  <div class="nav-links">
+    <a href="#privacy-policy">プライバシーポリシー</a>
+    <a href="#delete-account">アカウント・データの削除方法</a>
+    <a href="#terms">利用規約</a>
+    <a href="#contact">お問い合わせ</a>
+  </div>
+
+  <!-- 1. プライバシーポリシー -->
+  <section id="privacy-policy">
+    <h2>プライバシーポリシー</h2>
+    <p>「BookSync」（以下「本アプリ」）は、ユーザーのプライバシーを尊重し、個人情報の保護に努めます。本プライバシーポリシーでは、本アプリが取得する情報、その利用目的、および外部サービスとの連携について説明します。</p>
+
+    <h3>1. 取得する情報と利用目的</h3>
+    <ul>
+      <li><strong>認証・アカウント識別情報：</strong>本アプリは初回起動時にFirebase Authenticationによる匿名認証を行い、ランダムなユーザー識別子（UID）を発行します。また、ユーザーが任意でGoogleアカウント連携（バックアップ設定）を行った場合、Googleアカウントの識別情報およびメールアドレスを認証・データ引き継ぎ・復元の目的で利用します。</li>
+      <li><strong>ユーザー登録データ（蔵書・買い物メモ・設定情報）：</strong>ユーザーが登録した書籍情報（ISBN、タイトル、著者、出版社等）、買い物メモ、本棚管理情報（共有用の本棚IDを含む）、および表示設定をクラウドデータベース（Cloud Firestore）および端末内ストレージに保存し、データの表示や複数端末間の同期のために利用します。</li>
+      <li><strong>カメラ映像（バーコード読み取り）：</strong>書籍のISBNバーコードを読み取る目的でのみ端末のカメラを使用します。カメラ映像は端末内でのバーコード解析にのみリアルタイムで使用され、画像や動画として外部サーバーへ送信・保存されることはありません。</li>
+      <li><strong>広告配信に関する識別情報：</strong>本アプリでは広告配信のためGoogle AdMobを利用しており、広告ID（Advertising ID）、端末情報、広告の表示・クリックに関する情報が自動取得される場合があります。</li>
+    </ul>
+
+    <h3>2. 外部サービスの利用（第三者提供・情報収集モジュール）</h3>
+    <p>本アプリでは、機能提供および広告表示のために以下の外部サービスを利用しています。各サービスにおける情報の取り扱いについては、各提供事業者のプライバシーポリシーをご確認ください。</p>
+    <ul>
+      <li>
+        <strong>Google Firebase（Authentication / Cloud Firestore）</strong><br>
+        提供者：Google LLC / 用途：ユーザー認証、クラウドデータ保存・同期<br>
+        <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">Google プライバシーポリシー</a>
+      </li>
+      <li>
+        <strong>Google AdMob</strong><br>
+        提供者：Google LLC / 用途：バナー広告の配信<br>
+        <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">Google 広告に関するポリシー</a>
+      </li>
+      <li>
+        <strong>書籍情報検索API（楽天ブックスAPI / 楽天Kobo API / openBD / Google Books API）</strong><br>
+        用途：入力またはスキャンされたISBNや書籍キーワードに基づく書誌情報・表紙画像の取得（通信の安全性確保のためCloudflare Workersを中継して通信する場合があります）。
+      </li>
+    </ul>
+
+    <h3>3. アフィリエイトプログラムについて</h3>
+    <p>本アプリの「買い物メモ」機能における楽天ブックス検索リンクには、<strong>楽天アフィリエイト</strong>を利用しています。ユーザーが「[PR]」表記のあるリンクを経由して商品を購入された場合、本アプリ運営者に紹介料が支払われることがあります（ユーザーの購入価格が変わることはありません）。</p>
+
+    <h3>4. 本棚の共有機能に関するご注意</h3>
+    <p>本アプリの「本棚ID（招待ID）」を家族や第三者に共有して同じ本棚に参加した場合、参加メンバー全員がその本棚に登録された書籍および買い物メモを閲覧・追加・編集・削除できるようになります。招待IDは信頼できる相手にのみ共有してください。</p>
+  </section>
+
+  <!-- 2. アカウント・データの削除方法（Google Play データセーフティ対応） -->
+  <section id="delete-account">
+    <h2>アカウントおよびデータの削除方法</h2>
+    <p>ユーザーは、本アプリ内からいつでもご自身のアカウントおよび保存データを完全に削除することができます。</p>
+
+    <div class="delete-box">
+      <strong>【アプリ内からの削除手順】</strong>
+      <ol>
+        <li>本アプリを起動し、画面右上の<strong>「歯車アイコン（アプリ設定）」</strong>をタップします。</li>
+        <li>設定画面の最下部にある<strong>「アカウントを削除」</strong>をタップします。</li>
+        <li>確認ダイアログの内容を確認し、<strong>「削除する」</strong>をタップします。</li>
+      </ol>
+    </div>
+
+    <h3>削除されるデータと保持されるデータの範囲</h3>
+    <ul>
+      <li><strong>即時削除されるデータ：</strong>お客様のアカウント認証情報（Firebase Auth）、ユーザー設定情報、およびお客様自身が作成した初期本棚に紐づくすべての書籍データ・買い物メモデータがサーバーから完全に消去されます。この操作は取り消せません。</li>
+      <li><strong>セキュリティ上の再ログイン要件：</strong>Googleアカウント連携済みの状態で長期間経過している場合、不正削除防止のため一度サインアウトして再ログインしてから削除操作を行うよう案内が表示されることがあります。</li>
+      <li><strong>アプリをすでにアンインストールした場合（Webからの削除依頼）：</strong>端末の故障やアンインストール等によりアプリ内から削除操作が行えない場合は、下記「お問い合わせ」記載のメールアドレス宛に、連携していたGoogleアカウントのメールアドレス（または本棚ID）を添えてアカウント削除をご依頼ください。本人確認のうえ、速やかにサーバー上のデータを削除いたします。</li>
+    </ul>
+  </section>
+
+  <!-- 3. 利用規約 -->
+  <section id="terms">
+    <h2>利用規約</h2>
+    <p>本利用規約（以下「本規約」）は、本アプリの利用条件を定めるものです。本アプリをご利用いただくことで、本規約に同意したものとみなされます。</p>
+
+    <h3>1. サービス内容と変更</h3>
+    <p>本アプリは、個人の蔵書管理および購入メモ管理を支援する無料ツールです。運営者は、ユーザーへの事前通知なく本アプリの機能追加・変更・提供停止を行うことがあります。</p>
+
+    <h3>2. 禁止事項</h3>
+    <ul>
+      <li>本アプリのサーバーや連携APIに過度な負荷をかける行為、または不正アクセス行為</li>
+      <li>本アプリのリバースエンジニアリング、改ざん、または不正な目的での利用</li>
+      <li>法令または公序良俗に違反する行為、他者の権利を侵害する行為</li>
+    </ul>
+
+    <h3>3. 免責事項</h3>
+    <ul>
+      <li>外部APIから取得される書籍情報（タイトル、発売日、価格、表紙画像等）の正確性・完全性・最新性について、運営者は保証いたしません。</li>
+      <li>通信障害、システム不具合、端末の紛失、誤操作（連携解除やデータ削除を含む）等によりデータが消失した場合であっても、運営者は一切の責任を負いません。大切なデータはGoogleアカウント連携によるバックアップ機能をご利用ください。</li>
+      <li>本アプリの利用または利用不能によりユーザーに生じたいかなる損害についても、運営者に故意または重過失がある場合を除き、責任を負わないものとします。</li>
+    </ul>
+
+    <h3>4. 規約・ポリシーの改定</h3>
+    <p>運営者は、必要に応じて本規約およびプライバシーポリシーを改定できるものとします。重要な変更がある場合は本ページへの掲載をもって効力を生じるものとします。</p>
+  </section>
+
+  <!-- 4. お問い合わせ -->
+  <section id="contact">
+    <h2>お問い合わせ・運営者情報</h2>
+    <p>本アプリのプライバシーポリシー、データ削除依頼、不具合報告等に関するお問い合わせは、以下の窓口までご連絡ください。</p>
+    <ul>
+      <li><strong>運営者：</strong>【要変更：開発者名または屋号（例：BookSync 開発チーム）】</li>
+      <li><strong>連絡先メールアドレス：</strong><a href="mailto:【要変更：your-email@example.com】">【要変更：your-email@example.com】</a></li>
+    </ul>
+    <p style="margin-top: 16px; font-size: 13px;">制定日：【要変更：2026年12月〇日】</p>
+  </section>
+</main>
+
+<footer>
+  © 2026 BookSync. All rights reserved.
+</footer>
+
+</body>
+</html>
